@@ -1,11 +1,6 @@
-### Hello there, I am Neeraj Nerkar! 
+### Hello there, I am Neeraj Nerkar!
 
-
-I work on machine learning projects focused on medical imaging and autonomous driving systems. My current work includes deep learning for DWI-MRI data processing and simulation-based ADAS scenario modeling.
-
-I also build end-to-end ML pipelines and experimental systems, with an emphasis on clear implementation, reproducibility, and practical results.
-
-This GitHub contains applied ML projects and prototypes that connect research ideas with real-world use cases.
+I build deep learning models, data pipelines, and applied AI prototypes. My focus is on clean implementation, reproducibility, and translating research ideas into practical, working systems.
 
 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/NeerajNerkar) | [E-mail](mailto:neeraj.nerkar@gmail.com)
 
